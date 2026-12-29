@@ -1,12 +1,4 @@
 <Project>
-
-	<Target Name="BuildRustyDoorstop" BeforeTargets="CopyMiscFilesToOutputDir">
-		<!-- don't really see a reason why we'd want to build it in debug, it screws up the exports' names -->
-		<Exec  
-			Command="cargo build --release"
-			WorkingDirectory="$(MSBuildThisFileDirectory)/Doorstop" />
-	</Target>
-	
 	<Target Name="CopyMiscFilesToOutputDir" BeforeTargets="ZipOutputPath">
 		<Copy
 			SourceFiles="$(MSBuildThisFileDirectory)Doorstop/target/release/Doorstop.dll;$(MSBuildThisFileDirectory)Doorstop/src/lib/nethost.dll;$(MSBuildThisFileDirectory)README.md"

@@ -15,7 +15,6 @@ internal class StartupHook
 
     public static string DoesNotExistPath = "_doesnotexist_.exe";
 
-    [UnmanagedCallersOnly]
     public static void Initialize()
     {
         var silentExceptionLog = $"bepins&x_preloader_{DateTime.Now:yyyyMMdd_HHmmss_fff}.log";
